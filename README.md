@@ -1,6 +1,6 @@
-# 🍎 Fruit Classification with CNN
+# Fruit Classification with CNN
 
-## 📌 Kullanılan Kütüphaneler
+##  Kullanılan Kütüphaneler
 
 Bu projede görüntü işleme, veri hazırlama ve derin öğrenme modeli oluşturmak için çeşitli kütüphaneler kullanılmıştır.
 
@@ -34,7 +34,7 @@ CNN modeline veri vermeden önce görüntüler uygun formata dönüştürülmü�
 
 ---
 
-## 🧠 2. CNN Model Mimarisi
+##  2. CNN Model Mimarisi
 
 Model aşağıdaki katmanlardan oluşmaktadır:
 
